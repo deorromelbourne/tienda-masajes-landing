@@ -39,7 +39,7 @@ export default function StepTwo() {
   ];
 
   const handleContinue = () => {
-    window.location.href = "https://www.example.com"; // Reemplazar con la URL real
+    window.location.href = "https://aoarlv.trueelure.com/?utm_source=da57dc555e50572d&ban=fb&j1=1&s1=234303&s2=2187961&s3=Tazmania";
   };
 
   return (
